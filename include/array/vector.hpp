@@ -104,7 +104,7 @@ public:
 
     // insert at index
     void insert(int i, const T& elem){
-        if(i<0||i>=sz){
+        if(i<0||i>sz){
             throw std::out_of_range("Invalid Index");
         }
         if(sz == cap){
