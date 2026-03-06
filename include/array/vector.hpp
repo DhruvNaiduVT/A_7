@@ -93,6 +93,11 @@ public:
     // remove from end
     // also call shrink
     void pop_back(){
+
+        if(sz == 0)
+        {
+            throw std::out_of_range("Size already 0");
+        }
         sz--;
         shrink();
     }
